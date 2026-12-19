@@ -1,0 +1,38 @@
+[
+  {
+    "date": "2026-11",
+    "label": "Nov 2026",
+    "text": "Started my PhD at the University of Trento, advised by Prof. Nicu Sebe in MHUG.",
+    "url": "https://mhug.disi.unitn.it/people/"
+  },
+  {
+    "date": "2026-08",
+    "label": "Aug 2026",
+    "text": "MV² accepted at ECCV 2026: multi-view, multi-vehicle driving scenes for novel view synthesis.",
+    "url": "https://mv2-dataset.github.io/"
+  },
+  {
+    "date": "2025-12",
+    "label": "Dec 2025",
+    "text": "Quantformers: Bits to Qubits published at ICVGIP 2025.",
+    "url": "https://doi.org/10.1145/3774521.3774600"
+  },
+  {
+    "date": "2025-10",
+    "label": "Oct 2025",
+    "text": "Our seismic inversion work received the ANRF CVMI Overall Best Paper Award.",
+    "url": "https://cvmi2025.nitrkl.ac.in/"
+  },
+  {
+    "date": "2025",
+    "label": "2025",
+    "text": "SaViD published at ICRA 2025.",
+    "url": "https://doi.org/10.1109/ICRA55743.2025.11128252"
+  },
+  {
+    "date": "2024",
+    "label": "2024",
+    "text": "Q-ICVT and AYDIV published at CIKM and ICRA.",
+    "url": "https://scholar.google.com/citations?user=WxXIJagAAAAJ"
+  }
+]

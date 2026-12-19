@@ -1,0 +1,132 @@
+[
+  {
+    "id": "dharavath2026mv2",
+    "title": "MV²: Multi-View Multi-Vehicle Driving Dataset for Novel View Synthesis",
+    "authors": [
+      "Sanjay Bhargav Dharavath",
+      "Hanvitha Saraswathi Mukkamala",
+      "Faizan Farooq Khan",
+      "Ioannis Kakogeorgiou",
+      "Aditya Arun",
+      "C. V. Jawahar",
+      "Zakaria Laskar"
+    ],
+    "venue": "ECCV",
+    "year": "2026",
+    "image": "assets/img/publications/mv2-overview.webp",
+    "description": "A benchmark for novel view synthesis across car, two-wheeler, and drone viewpoints: 50 scenes, 12,000 registered images, and large changes in perspective.",
+    "links": {
+      "Project": "https://mv2-dataset.github.io/",
+      "Paper": "https://arxiv.org/abs/2608.12442",
+      "Dataset": "https://huggingface.co/datasets/sanjay810/mv2-dataset",
+      "Code": "https://github.com/sanjay-810/MV2dataset",
+      "PDF": "https://arxiv.org/pdf/2608.12442"
+    },
+    "bibtex": "@inproceedings{dharavath2026mv2,\n  title={MV2: Multi-View Multi-Vehicle Driving Dataset for Novel View Synthesis},\n  author={Sanjay Bhargav Dharavath and Hanvitha Saraswathi Mukkamala and Faizan Farooq Khan and Ioannis Kakogeorgiou and Aditya Arun and C. V. Jawahar and Zakaria Laskar},\n  booktitle={European Conference on Computer Vision (ECCV)},\n  year={2026}\n}",
+    "category": "peer-reviewed"
+  },
+  {
+    "id": "quantformers2025",
+    "title": "Quantformers: Bits to Qubits",
+    "authors": [
+      "Sanjay Bhargav Dharavath",
+      "Hanvitha Saraswathi Mukkamala"
+    ],
+    "venue": "ICVGIP",
+    "year": "2025",
+    "image": "assets/img/publications/quantformers2025.svg",
+    "description": "Work connecting classical and quantum computing, published at ICVGIP 2025.",
+    "links": {
+      "DOI": "https://doi.org/10.1145/3774521.3774600"
+    },
+    "bibtex": "@inproceedings{quantformers2025,\n  title={Quantformers: Bits to Qubits},\n  author={Sanjay Bhargav Dharavath and Hanvitha Saraswathi Mukkamala},\n  booktitle={ICVGIP},\n  year={2025},\n  doi={10.1145/3774521.3774600}\n}",
+    "category": "peer-reviewed"
+  },
+  {
+    "id": "seismic2025",
+    "title": "Physics-Informed Sparse Seismic Inversion with Wedgelet-TGV and Hybrid ADMM-ALM-AFISTA Algorithm",
+    "authors": [
+      "Supriyo Chakraborty",
+      "Nikhil Pandey",
+      "Sanjay Bhargav Dharavath",
+      "Aurobinda Routray"
+    ],
+    "venue": "CVMI",
+    "year": "2025",
+    "image": "assets/img/publications/seismic2025.svg",
+    "description": "Combines physics-informed sparse inversion and edge-preserving regularization to recover fine subsurface structure from seismic observations.",
+    "links": {
+      "DOI": "https://doi.org/10.1109/CVMI66673.2025.11337596"
+    },
+    "bibtex": "@inproceedings{seismic2025,\n  title={Physics-Informed Sparse Seismic Inversion with Wedgelet-TGV and Hybrid ADMM-ALM-AFISTA Algorithm},\n  author={Supriyo Chakraborty and Nikhil Pandey and Sanjay Bhargav Dharavath and Aurobinda Routray},\n  booktitle={CVMI},\n  year={2025},\n  doi={10.1109/CVMI66673.2025.11337596}\n}",
+    "award": "ANRF CVMI Overall Best Paper Award",
+    "award_url": "https://cvmi2025.nitrkl.ac.in/",
+    "category": "peer-reviewed"
+  },
+  {
+    "id": "11128252",
+    "title": "SaViD: Spectravista Aesthetic Vision Integration for Robust and Discerning 3D Object Detection in Challenging Environments",
+    "authors": [
+      "Tanmoy Dam",
+      "Sanjay Bhargav Dharavath",
+      "Sameer Alam",
+      "Nimrod Lilith",
+      "Aniruddha Maiti",
+      "Supriyo Chakraborty",
+      "Mir Feroskhan"
+    ],
+    "venue": "ICRA",
+    "year": "2025",
+    "image": "assets/img/publications/savid_framework.webp",
+    "links": {
+      "Code": "https://github.com/sanjay-810/SAVID",
+      "DOI": "https://doi.org/10.1109/ICRA55743.2025.11128252"
+    },
+    "bibtex": "@inproceedings{11128252,\n  author={Dam, Tanmoy and Dharavath, Sanjay Bhargav and Alam, Sameer and Lilith, Nimrod and Maiti, Aniruddha and Chakraborty, Supriyo and Feroskhan, Mir},\n  booktitle={2025 IEEE International Conference on Robotics and Automation (ICRA)},\n  title={SaViD: Spectravista Aesthetic Vision Integration for Robust and Discerning 3D Object Detection in Challenging Environments},\n  year={2025},\n  volume={},\n  number={},\n  pages={15711-15718},\n  keywords={Laser radar;Three-dimensional displays;Object detection;Sensor fusion;Feature extraction;Cameras;Airports;Robustness;Sensors;Data mining;GMAN;ASMN;KGF;Multi-modal fusion;3D object detection},\n  doi={10.1109/ICRA55743.2025.11128252},\n  html = {https://github.com/sanjay-810/SAVID},\n  pdf = {https://doi.org/10.1109/ICRA55743.2025.11128252},\n  img = {assets/img/publications/savid_framework.jpg},\n}",
+    "category": "peer-reviewed",
+    "description": "Multi-modal LiDAR and camera fusion for robust 3D object detection in challenging environments."
+  },
+  {
+    "id": "10.1145/3627673.3679984",
+    "title": "Quantum Inverse Contextual Vision Transformers (Q-ICVT): A New Frontier in 3D Object Detection for AVs",
+    "authors": [
+      "Sanjay Bhargav Dharavath",
+      "Tanmoy Dam",
+      "Supriyo Chakraborty",
+      "Prithwiraj Roy",
+      "Aniruddha Maiti"
+    ],
+    "venue": "CIKM",
+    "year": "2024",
+    "image": "assets/img/publications/cikm.webp",
+    "links": {
+      "Code": "https://github.com/sanjay-810/Qicvt",
+      "DOI": "https://doi.org/10.1145/3627673.3679984"
+    },
+    "bibtex": "@inproceedings{10.1145/3627673.3679984,\nauthor = {Dharavath, Sanjay Bhargav and Dam, Tanmoy and Chakraborty, Supriyo and Roy, Prithwiraj and Maiti, Aniruddha},\ntitle = {Quantum Inverse Contextual Vision Transformers (Q-ICVT): A New Frontier in 3D Object Detection for AVs},\nyear = {2024},\nisbn = {9798400704369},\npublisher = {Association for Computing Machinery},\naddress = {New York, NY, USA},\nurl = {https://doi.org/10.1145/3627673.3679984},\ndoi = {10.1145/3627673.3679984},\nabstract = {The field of autonomous vehicles (AVs) predominantly leverages multi-modal integration of LiDAR and camera data to achieve better performance compared to using a single modality. However, the fusion process encounters challenges in detecting distant objects due to the disparity between the high resolution of cameras and the sparse data from LiDAR. Insufficient integration of global perspectives with local-level details results in sub-optimal fusion performance.To address this issue, we have developed an innovative two-stage fusion process called Quantum Inverse Contextual Vision Transformers (Q-ICVT). This approach leverages adiabatic computing in quantum concepts to create a novel reversible vision transformer known as the Global Adiabatic Transformer (GAT). GAT aggregates sparse LiDAR features with semantic features in dense images for cross-modal integration in a global form. Additionally, the Sparse Expert of Local Fusion (SELF) module maps the sparse LiDAR 3D proposals and encodes position information of the raw point cloud onto the dense camera feature space using a gating point fusion approach. Our experiments show that Q-ICVT achieves an mAPH of 82.54 for L2 difficulties on the Waymo dataset, improving by 1.88\\% over current state-of-the-art fusion methods. We also analyze GAT and SELF in ablation studies to highlight the impact of Q-ICVT. Our code is available at https://github.com/sanjay-810/Qicvt},\nbooktitle = {Proceedings of the 33rd ACM International Conference on Information and Knowledge Management},\npages = {3724–3729},\nnumpages = {6},\nkeywords = {3d object detection, gat, multi-modal fusion, self},\nlocation = {Boise, ID, USA},\nseries = {CIKM '24},\nhtml = {https://github.com/sanjay-810/Qicvt},\npdf = {https://doi.org/10.1145/3627673.3679984},\nimg = {assets/img/publications/cikm.png},\n}",
+    "category": "peer-reviewed",
+    "description": "Combines global cross-modal integration with local feature fusion to improve 3D object detection for autonomous vehicles."
+  },
+  {
+    "id": "10610908",
+    "title": "AYDIV: Adaptable Yielding 3D Object Detection via Integrated Contextual Vision Transformer",
+    "authors": [
+      "Tanmoy Dam",
+      "Sanjay Bhargav Dharavath",
+      "Sameer Alam",
+      "Nimrod Lilith",
+      "Supriyo Chakraborty",
+      "Mir Feroskhan"
+    ],
+    "venue": "ICRA",
+    "year": "2024",
+    "image": "assets/img/publications/Aydiv_framework.webp",
+    "links": {
+      "Code": "https://github.com/sanjay-810/AYDIV2",
+      "DOI": "https://doi.org/10.1109/ICRA57147.2024.10610908"
+    },
+    "bibtex": "@inproceedings{10610908,\n  author={Dam, Tanmoy and Dharavath, Sanjay Bhargav and Alam, Sameer and Lilith, Nimrod and Chakraborty, Supriyo and Feroskhan, Mir},\n  booktitle={2024 IEEE International Conference on Robotics and Automation (ICRA)},\n  title={AYDIV: Adaptable Yielding 3D Object Detection via Integrated Contextual Vision Transformer},\n  year={2024},\n  volume={},\n  number={},\n  pages={10657-10664},\n  keywords={Three-dimensional displays;Laser radar;Object detection;Transformers;Cameras;Feature extraction;Robustness;GCFAT;SFFA;VGA;Multi-modal fusion;3D object detection},\n  doi={10.1109/ICRA57147.2024.10610908},\n  html = {https://github.com/sanjay-810/AYDIV2},\n  pdf = {https://doi.org/10.1109/ICRA57147.2024.10610908},\n  img = {assets/img/publications/Aydiv_framework.png}}",
+    "category": "peer-reviewed",
+    "description": "A contextual vision transformer integrating camera and LiDAR information for adaptable 3D object detection."
+  }
+]
